@@ -10,7 +10,7 @@ Early-stage AI companies are hard to analyze from the outside: there are few pub
 | Skill | What it does | Status |
 | --- | --- | --- |
 | [early-ai-valuation](./early-ai-valuation/SKILL.md) | Estimates a valuation range for an early-stage AI company from two angles: labor cost saved, and the team's market compensation × PS multiple | Available |
-| Valuation-to-ARR | Derives a company's implied ARR from its valuation | Planned |
+| [valuation-to-arr](./valuation-to-arr/SKILL.md) | Derives the implied ARR at each funding round from that round's valuation and stage multiple, then checks round-to-round growth, step-ups and burn for consistency | Available |
 
 ## How to use
 
